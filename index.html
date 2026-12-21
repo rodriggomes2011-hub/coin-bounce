@@ -418,4 +418,11 @@ if(LS.g('cb_seen')=='1')$('intro').classList.add('hide');else intro();
 requestAnimationFrame(frame);
 })();
 </script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
 </body></html>
